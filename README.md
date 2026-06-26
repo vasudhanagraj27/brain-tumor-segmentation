@@ -1,6 +1,3 @@
-# final-project-optimizers
-
-
 # Brain Tumour Segmentation in MRI Images Using Deep Learning
 
 ## Overview
