@@ -1,0 +1,7 @@
+streamlit
+torch
+nibabel
+numpy
+scikit-learn
+matplotlib
+plotly
